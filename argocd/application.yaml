@@ -1,4 +1,4 @@
-apiVersion: argoproj.io/v1alpha1
+﻿apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: netflix-app
@@ -6,11 +6,7 @@ metadata:
 spec:
   project: default
   source:
-<<<<<<< HEAD
-    repoURL: https://github.com/YOUR_ORG/netflix-gitops.git
-=======
     repoURL: https://github.com/Praful-358/netflix-gitops.git
->>>>>>> 59e9ecb (updated-1)
     targetRevision: master
     path: charts/netflix-app
     helm:
